@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "nocreepergrief",
+  "version": "1.0.0",
+  "name": "No Creeper Grief",
+  "description": "Creeper explosions keep vanilla damage but break no blocks.",
+  "environment": "*",
+  "mixins": ["nocreepergrief.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25"
+  }
+}
